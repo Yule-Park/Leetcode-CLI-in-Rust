@@ -35,13 +35,3 @@ cargo run -- submit 1 two_sum.cpp
 ```
 
 Here, `1` is the LeetCode problem number for Two Sum, and `two_sum.cpp` is the included C++ solution. This command submits the file under your account, prints a submission ID, and waits for LeetCode to judge it. The expected result is `Verdict: Accepted`.
-
-## 4. Check the verdict again
-
-Replace `SUBMISSION_ID` with the number printed in the previous step.
-
-```sh
-cargo run -- status SUBMISSION_ID two-sum
-```
-
-The `two-sum` argument is the problem slug. It lets the CLI check saved submission history if live polling times out.
