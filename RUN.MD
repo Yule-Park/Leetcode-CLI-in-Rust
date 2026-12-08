@@ -20,8 +20,8 @@ The first run downloads and compiles the dependencies. When it finishes, you sho
 4. In the project directory, type `bash` and press Enter. Run the following lines **one at a time**. At each prompt, paste the matching cookie value and press Enter. The terminal hides your input.
 
 ```bash
-read -rsp 'LEETCODE_SESSION: ' LEETCODE_SESSION; echo
-read -rsp 'csrftoken: ' LEETCODE_CSRFTOKEN; echo
+read -rs 'LEETCODE_SESSION?Paste LEETCODE_SESSION: ' && echo
+read -rs 'LEETCODE_CSRFTOKEN?Paste csrftoken: ' && echo
 export LEETCODE_SESSION LEETCODE_CSRFTOKEN
 cargo run -- identity
 ```
