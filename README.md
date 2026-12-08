@@ -1,5 +1,5 @@
 
-# CS128-Honors-Project
+# Leetcode CLI in Rust
 
 ## Group Name
 
